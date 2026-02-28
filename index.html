@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ZAY — Scroll Story</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true"></div>
+
+  <main id="stage" class="stage" aria-label="Scroll story">
+    <!-- Scene 1 -->
+    <section class="scene is-active" data-scene="1">
+      <div class="content center">
+        <p class="kicker">WELCOME</p>
+
+        <h1 class="hero">
+          <span class="glow namewave" aria-label="ZAY">ZAAY</span>
+          <span class="glow namewave" aria-label="ZAY">(16699)</span>
+          <span class="muted">SCROLL DOWN</span>
+        </h1>
+
+        <p class="sub">
+          Scroll (or use <span class="kbd">↓</span> / <span class="kbd">Space</span>) to advance.
+        </p>
+
+        <div class="scroll-indicator" aria-hidden="true">
+          <span class="mouse"></span>
+          <span class="arrow"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scene 2 -->
+    <section class="scene" data-scene="2">
+      <div class="media">
+        <img
+          src="https://xatimg.com/image/r8nYKi5lU8qK.jpg"
+          alt="Abstract neon city"
+          loading="eager"
+        />
+        <div class="shade"></div>
+      </div>
+
+      <div class="content left">
+        <p class="kicker">Chapter 2</p>
+        <h2 class="title">Keep going.</h2>
+        <p class="sub">Every decision leads you to somewhere, make them wisely.</p>
+      </div>
+    </section>
+
+    <!-- Scene 3 -->
+    <section class="scene" data-scene="3">
+      <div class="media">
+        <img
+          src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=80"
+          alt="Cosmic landscape"
+          loading="lazy"
+        />
+        <div class="shade"></div>
+      </div>
+
+      <div class="content right glass">
+        <p class="kicker">Chapter 3</p>
+        <h2 class="title">My Love ♥</h2>
+        <p class="sub">
+          Today, Tomorrow and Everyday with you ♥!
+        </p>
+
+        <!-- Added: image + text -->
+        <figure class="love-block">
+          <img
+            class="love-img"
+            src="https://xatimg.com/image/ct7kDX3eZ3dq.jpg"
+            alt="Gomi"
+            loading="lazy"
+          />
+          <figcaption class="love-caption">GOMI ♥</figcaption>
+        </figure>
+
+        <!-- Updated button -->
+        <a class="btn" href="https://xat.me/2025" target="_blank" rel="noopener noreferrer">
+          Amor
+        </a>
+      </div>
+    </section>
+
+    <!-- Scene 4 (optional end screen) -->
+    <section class="scene" data-scene="4">
+      <div class="content center">
+        <p class="kicker">THE END</p>
+        <h2 class="title">This is it for now!</h2>
+        <p class="sub">Thanks for visiting my xatspace.</p>
+        <button class="btn" id="restartBtn" type="button">Restart</button>
+      </div>
+    </section>
+
+    <aside class="hud" aria-label="Progress">
+      <div class="dots" id="dots"></div>
+      <div class="counter" id="counter" aria-live="polite">01 / 04</div>
+    </aside>
+  </main>
+
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
